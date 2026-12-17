@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "fovardclient",
+	"version": "${version}",
+	"name": "fovard client",
+	"description": "fovard client (fc) — легальный визуальный и PvP-помощник для Minecraft 1.21.11.",
+	"authors": [
+		"fovard"
+	],
+	"license": "MIT",
+	"icon": "assets/fovardclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"ru.fovard.FovardMod"
+		],
+		"client": [
+			"ru.fovard.client.FovardClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "fovardclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
